@@ -1,3 +1,0 @@
-◇ injected env (1) from .env // tip: ⌘ custom filepath { path: '/custom/path/.env' }
-Steam Status Server running on http://localhost:3002
-Make sure STEAM_API_KEY environment variable is set!
