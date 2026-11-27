@@ -1,39 +1,21 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
-    <meta charset="UTF-8">
+    <title>LittleOS</title>
+    <link rel="stylesheet" href="style.css" />
+    <meta http-equiv="Content-Type" content="text/html;charset=UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>HeavyOS</title>
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" type="text/css" href="style.css" />
 </head>
+
 <body>
-    <div class="topbar" id="top">
-        <p class="topbar-text" id="steamStatus">🔄 Loading Steam...</p>
-        <p class="topbar-note">🇷🇺 Im a top 10 russian 🇷🇺</p>
-        <p id="timeElement">6/21/2023 3:41 PM</p>
-    </div>
-    <div class="desktop-icons">
-        <div class="desktop-icon" id="aboutMeIcon">
-            <div class="desktop-icon-glyph">📁</div>
-            <span class="desktop-icon-label">About Me</span>
-        </div>
-        <div class="desktop-icon" id="certificatesIcon">
-            <img src="./gnome-certificate.png" style="width: 40px; height: 40px; border-radius: 8px;">
-            <span class="desktop-icon-label">Certificates</span>
-        </div>
-        <div class="desktop-icon" id="infoIcon">
-            <div class="desktop-icon-glyph">ℹ️</div>
-            <span class="desktop-icon-label">Info</span>
-        </div>
-        <div class="desktop-icon" id="slackIcon">
-            <div class="desktop-icon-glyph">💬</div>
-            <span class="desktop-icon-label">Slack</span>
-        </div>
-    </div>
-    <div class="window" id="welcome" style="top: calc(50% - 90px); left: calc(50% - 180px); ">
+    <header>
+        <nav class="topbar" id="top">
+            <p id="timeElement">0/00/0000 00:00 PM</p>
+        </nav>
+    </header>
+
+    <div class="window" id="welcome">
         <div class="windowheader" id="welcomeheader">
             <div class="header-group">
                 <h1 class="window-title">My website</h1>
@@ -43,49 +25,50 @@
         <div class="window-content">
             <h2>Introduction</h2>
             <p>Hello! It's me, Sebastien.</p>
-            <img class="profile-image" src="heavytf2_light.jpg" alt="Team Fortress 2 Heavy profile image">
-            <p><a href="https://steamcommunity.com/profiles/76561199625864095/" target="_blank" rel="noopener noreferrer">My Steam Profile</a></p>
-            <p><strong>I don't have a good enough image to use as a profile picture, so for now I'm using Heavy from TF2.</strong></p>
-            <p>I'm 13, and since I was 10 I became interested in coding during COVID-19 when nobody had anything to do.</p>
+            <p><strong>I don't have a good enough image to use as a profile picture, so for now I'm using Heavy from
+                    TF2.</strong></p>
+            <p>I'm 13, and since I was 10 I became interested in coding during COVID-19 when nobody had anything to do.
+            </p>
             <p>Now I'm currently learning Unity development and JavaScript.</p>
             <p>Lowkey school is boring af rn.</p>
             <p>Im actually learning things but half of the time its just a work period.</p>
         </div>
     </div>
-    <div class="window" id="info" style="top: calc(50% - 150px); left: calc(50% - 250px); display: none;">
+    <div class="window" id="info">
         <div class="windowheader" id="infoheader">
             <div class="header-group">
                 <h1 class="window-title">Info</h1>
             </div>
             <div class="closebutton" id="infoclose"></div>
         </div>
-        <div class="window-content" id="infoContent" contenteditable="true" style="outline: none; min-height: 250px; max-height: 350px; overflow-y: auto; padding: 16px; white-space: pre-wrap; word-wrap: break-word; cursor: text;">
+        <div class="window-content" id="infoContent" contenteditable="true">
             <p>School is very boring but also fun at the same time.</p>
             <p>I do have like 1000 hours on Team forteress 2</p>
             <p>And i finnaly beat Half Life 2!</p>
         </div>
     </div>
-    <div class="window" id="certificates" style="top: calc(50% - 240px); left: calc(50% - 320px); display: none;">
-       <div class="windowheader" id="certificatesheader">
-           <div class="header-group">
-               <h1 class="window-title">Certificates</h1>
-           </div>
-           <div class="closebutton" id="certificatesclose"></div>
-       </div>
-       <div class="window-content" style="height: 480px; width: 640px; padding: 16px; display: flex; gap: 16px;">
-           <div id="certificatesList" style="display: flex; flex-direction: column; gap: 8px; overflow-y: auto; width: 200px; flex-shrink: 0;"></div>
-           <div id="certificateViewer" style="flex: 1; background-color: #f5f5f5; border-radius: 8px; overflow: hidden;"></div>
-       </div>
-    </div>
+
+    <section class="desktop-icons">
+        <div class="desktop-icon" id="aboutMeIcon">
+            <div class="desktop-icon-glyph">📁</div>
+            <span class="desktop-icon-label">About Me</span>
+        </div>
+        <div class="desktop-icon" id="infoIcon">
+            <div class="desktop-icon-glyph">ℹ️</div>
+            <span class="desktop-icon-label">Info</span>
+        </div>
+    </section>
+
     <script>
-    function updateTime() {
-        var currentTime = new Date().toLocaleString();
-        var timeText = document.querySelector("#timeElement");
-        timeText.innerHTML = currentTime;
-    }
-    setInterval(updateTime, 1000);
-</script>
-  <script src="script.js"></script>
+        function updateTime() {
+            var currentTime = new Date().toLocaleString();
+            var timeText = document.querySelector("#timeElement");
+            timeText.innerHTML = currentTime;
+        }
+        setInterval(updateTime, 1000);
+    </script>
+    <script src="script.js"></script>
 
 </body>
+
 </html>

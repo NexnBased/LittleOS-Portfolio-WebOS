@@ -1,211 +1,164 @@
+@import url('https://fonts.googleapis.com/css2?family=Noto+Sans:ital,wght@0,100..900;1,100..900&display=swap');
+
+* {
+  margin: 0;
+}
+
 body {
-  font-family: Helvetica, "Noto Sans", sans-serif;
-  margin: 0;
   min-height: 100vh;
-  background-image: url("2fort_invasion.jpeg");
-  background-size: cover;
-  background-position: center;
-  background-repeat: no-repeat;
-}
-
-.topbar {
-  position: absolute;
-  width: 100%;
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  backdrop-filter: blur(10px);
-  background-color: rgba(0, 0, 0, 0.125);
-  color: #fff;
-  padding: 8px 16px;
-  box-sizing: border-box;
-}
-
-.topbar-text,
-.topbar-note,
-#timeElement {
-  margin: 0;
-  padding: 4px 12px;
-  border-radius: 16px;
-  background-color: rgba(255, 255, 255, 0.125);
-}
-
-.topbar-text {
-  font-weight: 700;
-}
-
-.topbar-note {
-  position: absolute;
-  left: 16px;
-  background-color: rgba(255, 255, 255, 0.25);
-}
-
-#timeElement {
-  position: absolute;
-  right: 16px;
-}
-
-.window {
-  border: solid;
-  display: flex;
-  flex-direction: column;
-  border-radius: 16px;
-  position: absolute;
-  backdrop-filter: blur(24px);
-  -webkit-backdrop-filter: blur(24px);
-  background-color: rgba(172, 172, 172, 0.6);
-}
-
-.windowheader {
-  display: flex;
-  align-items: center;
-  cursor: grab;
-  justify-content: space-between;
-  margin: 16px 16px 32px;
-  padding: 12px 20px;
-  background-color: #000;
-  color: #fff;
-  border-radius: 12px;
-  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.35);
-}
-
-.windowheader .header-group {
-  display: flex;
-  gap: 16px;
-  align-items: center;
-  flex: 1;
-}
-
-.window-title {
-  margin: 0;
-  font-family: "Space Grotesk", Helvetica, sans-serif;
-  font-weight: 700;
-  letter-spacing: 0.5px;
-}
-
-.window-content {
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  text-align: center;
-  padding: 0 24px 24px;
-  font-family: "Space Grotesk", Helvetica, sans-serif;
-  letter-spacing: 0.2px;
-}
-
-.window-content h2 {
-  font-family: "Space Grotesk", Helvetica, sans-serif;
-  font-weight: 700;
-  letter-spacing: 0.5px;
-}
-
-h2 {
-  margin: 0 0 12px;
-}
-
-.profile-image {
-  width: 128px;
-  height: 128px;
-  display: block;
-  border-radius: 16px;
-  object-fit: cover;
-  margin-bottom: 16px;
-}
-
-a {
-  color: #0066cc;
-  text-decoration: none;
-}
-
-a:hover {
-  text-decoration: underline;
-}
-
-.desktop-icons {
-  position: absolute;
-  top: 72px;
-  left: 16px;
-  display: flex;
-  flex-direction: column;
-  gap: 12px;
-}
-
-.desktop-icon {
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  width: 96px;
-  padding: 8px;
-  border-radius: 12px;
-  cursor: pointer;
-  color: #fff;
-  font-family: "Space Grotesk", Helvetica, sans-serif;
+  position: relative;
+  overflow-x: hidden;
+  background: #1d0417;
+  font-family: "Noto Sans", sans-serif;
+  background-image:
+    radial-gradient(rgba(255, 255, 255, 0.07) 1px, transparent 1px),
+    conic-gradient(from 215deg at 65% 45%, rgba(233, 84, 32, 0.35), transparent 38%),
+    linear-gradient(125deg, transparent 35%, rgba(119, 41, 83, 0.55) 55%, rgba(233, 84, 32, 0.25) 75%, transparent 90%),
+    radial-gradient(circle at 25% 75%, rgba(168, 50, 121, 0.45), transparent 60%);
+  background-size: 28px 28px, 140% 140%, 140% 140%, 140% 140%;
+  background-blend-mode: normal, screen, screen, normal;
+  background-attachment: fixed;
+  animation: Wallpaper 20s ease-in-out infinite alternate;
   user-select: none;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-direction: column;
 }
 
-.desktop-icon-glyph {
-  font-size: 40px;
-  line-height: 1;
+body::before {
+  content: "";
+  position: fixed;
+  top: -10%;
+  right: -5%;
+  width: 55vw;
+  height: 75vh;
+  background: linear-gradient(135deg, rgba(233, 84, 32, 0.28), rgba(119, 41, 83, 0.15));
+  clip-path: polygon(25% 0%, 100% 0%, 100% 85%, 10% 60%);
+  z-index: -1;
+  pointer-events: none;
+  animation: Shard 16s ease-in-out infinite alternate;
 }
 
-.desktop-icon-label {
-  margin-top: 6px;
-  padding: 2px 6px;
-  border-radius: 6px;
-  text-align: center;
-  font-size: 13px;
-  text-shadow: 0 1px 3px rgba(0, 0, 0, 0.6);
+body::after {
+  content: "";
+  position: fixed;
+  bottom: -15%;
+  left: -10%;
+  width: 65vw;
+  height: 65vh;
+  background: linear-gradient(45deg, rgba(44, 0, 30, 0.8), rgba(233, 84, 32, 0.22));
+  border-radius: 38% 62% 55% 45% / 48% 35% 65% 52%;
+  z-index: -1;
+  pointer-events: none;
+  animation: Wave 22s ease-in-out infinite alternate;
 }
 
-.desktop-icon.selected {
-  background-color: rgba(255, 255, 255, 0.25);
-  backdrop-filter: blur(6px);
+@keyframes Wallpaper {
+  0% {
+    background-position: 0 0, 0% 20%, 10% 30%, 0% 50%;
+  }
+
+  100% {
+    background-position: 0 0, 100% 80%, 90% 70%, 100% 50%;
+  }
 }
 
-.desktop-icon.selected .desktop-icon-label {
-  background-color: rgba(0, 102, 204, 0.85);
-  text-shadow: none;
+@keyframes Shard {
+  0% {
+    transform: translate(0, 0) rotate(0deg);
+  }
+
+  100% {
+    transform: translate(-3%, 4%) rotate(2deg);
+  }
 }
 
-.closebutton {
-  width: 32px;
-  height: 32px;
+@keyframes Wave {
+  0% {
+    border-radius: 38% 62% 55% 45% / 48% 35% 65% 52%;
+    transform: translate(0, 0);
+  }
+
+  100% {
+    border-radius: 52% 48% 35% 65% / 35% 60% 40% 65%;
+    transform: translate(3%, -3%);
+  }
+}
+
+header {
+  width: 100%;
+  height: fit-content;
+  border: none;
+  padding: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+header > nav.topbar {
+  width: fit-content;
+  height: fit-content;
+  padding: 6px 12px 6px 16px;
+  background: #ffffff75;
+  border-radius: 8px;
+  -webkit-backdrop-filter: blur(12px);
+  transition: all 0.3s;
+}
+
+header > nav.topbar:hover {
+  transform: scale(1.2);
+  border-radius: 24px;
+  background: #ffffffe7;
+}
+
+section.desktop-icons {
+  width: fit-content;
+  height: fit-content;
+  gap: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 8px;
+  background: #ffffff75;
+  border-radius: 16px;
+  margin-bottom: 12px;
+}
+
+section.desktop-icons > div.desktop-icon {
+  width: 120px;
+  height: 60px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  gap: 4px;
+  padding: 4px;
+  border-radius: 16px;
+}
+
+section.desktop-icons > div.desktop-icon:hover {
+  background: #1d0417;
+  color: white;
+}
+
+div.window {}
+
+div.window > div.windowheader {
+  width: 100%;
+  height: fit-content;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+  padding: 6px;
+  background: orange;
+}
+
+div.window > div.windowheader > div.closebutton {
+  width: 40px;
+  height: 40px;
+  background: red;
+  border-radius: 12%;
   cursor: pointer;
-  background-color: #EC6B5E;
-  border-radius: 64px;
-  border: solid 1px rgba(0, 0, 0, 0.25);
-  margin-left: 16px;
 }
-
-/* Notes App Styling */
-#notes .window-content {
-  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
-  color: #fff;
-}
-
-#notes .window-content h2 {
-  color: #fff;
-}
-
-#notes .window-content p {
-  color: #fff;
-}
-
-#sidebar {
-  background-color: rgba(255, 255, 255, 0.1) !important;
-}
-
-#sidebar > div {
-  background-color: rgba(255, 255, 255, 0.2) !important;
-  color: #fff !important;
-  border: 1px solid rgba(255, 255, 255, 0.3) !important;
-}
-
-#sidebar > div:hover {
-  background-color: rgba(255, 255, 255, 0.3) !important;
-}
-
-#notesContent {
-  color: #fff;
-}
-
