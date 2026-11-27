@@ -2,73 +2,27 @@
 <html lang="en">
 
 <head>
-    <title>LittleOS</title>
-    <link rel="stylesheet" href="style.css" />
-    <meta http-equiv="Content-Type" content="text/html;charset=UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>LittleOS</title>
+  <link rel="stylesheet" href="./style.css">
+  <link rel="shortcut icon" href="https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Tux.svg/960px-Tux.svg.png"
+    type="image/x-icon">
+  <meta http-equiv="Content-Type" content="text/html;charset=UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
 </head>
 
 <body>
-    <header>
-        <nav class="topbar" id="top">
-            <p id="timeElement">0/00/0000 00:00 PM</p>
-        </nav>
-    </header>
-
-    <div class="window" id="welcome">
-        <div class="windowheader" id="welcomeheader">
-            <div class="header-group">
-                <h1 class="window-title">My website</h1>
-            </div>
-            <div class="closebutton" id="welcomeclose"></div>
-        </div>
-        <div class="window-content">
-            <h2>Introduction</h2>
-            <p>Hello! It's me, Sebastien.</p>
-            <p><strong>I don't have a good enough image to use as a profile picture, so for now I'm using Heavy from
-                    TF2.</strong></p>
-            <p>I'm 13, and since I was 10 I became interested in coding during COVID-19 when nobody had anything to do.
-            </p>
-            <p>Now I'm currently learning Unity development and JavaScript.</p>
-            <p>Lowkey school is boring af rn.</p>
-            <p>Im actually learning things but half of the time its just a work period.</p>
-        </div>
+  <div class="menubar">
+    <div class="menubar-left">
+      <span>LittleOS</span>
+      <span class="app-name" id="appName"></span>
     </div>
-    <div class="window" id="info">
-        <div class="windowheader" id="infoheader">
-            <div class="header-group">
-                <h1 class="window-title">Info</h1>
-            </div>
-            <div class="closebutton" id="infoclose"></div>
-        </div>
-        <div class="window-content" id="infoContent" contenteditable="true">
-            <p>School is very boring but also fun at the same time.</p>
-            <p>I do have like 1000 hours on Team forteress 2</p>
-            <p>And i finnaly beat Half Life 2!</p>
-        </div>
+    <div class="menubar-right">
+      <span id="clock"></span>
     </div>
-
-    <section class="desktop-icons">
-        <div class="desktop-icon" id="aboutMeIcon">
-            <div class="desktop-icon-glyph">📁</div>
-            <span class="desktop-icon-label">About Me</span>
-        </div>
-        <div class="desktop-icon" id="infoIcon">
-            <div class="desktop-icon-glyph">ℹ️</div>
-            <span class="desktop-icon-label">Info</span>
-        </div>
-    </section>
-
-    <script>
-        function updateTime() {
-            var currentTime = new Date().toLocaleString();
-            var timeText = document.querySelector("#timeElement");
-            timeText.innerHTML = currentTime;
-        }
-        setInterval(updateTime, 1000);
-    </script>
-    <script src="script.js"></script>
-
+  </div>
+  <div class="windows" id="windows"></div>
+  <div class="dock" id="dock"></div>
+  <script src="script.js"></script>
 </body>
 
 </html>
