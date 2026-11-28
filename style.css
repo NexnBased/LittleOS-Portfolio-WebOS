@@ -174,14 +174,6 @@ body[data-wp="ocean"] {
   background: #ff5f57;
 }
 
-.tl.min {
-  background: #febc2e;
-}
-
-.tl.max {
-  background: #28c840;
-}
-
 .window:not(.focused) .tl {
   background: #555;
 }
@@ -368,6 +360,10 @@ h3 {
   margin-bottom: 6px;
 }
 
+a {
+  color: orange;
+}
+
 p {
   color: var(--text-dim);
   margin-bottom: 10px;
@@ -385,26 +381,8 @@ p:last-child {
 .hero {
   display: flex;
   align-items: center;
-  gap: 14px;
+  flex-direction: column;
   margin-bottom: 18px;
-}
-
-.avatar {
-  width: 54px;
-  height: 54px;
-  border-radius: 14px;
-  background: linear-gradient(135deg, var(--accent), #c03a10);
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  font-size: 24px;
-  font-weight: 700;
-  color: #fff;
-  flex-shrink: 0;
-}
-
-.hero-text h1 {
-  margin-bottom: 2px;
 }
 
 .project-list {
@@ -420,18 +398,6 @@ p:last-child {
   padding: 14px;
   background: rgba(255, 255, 255, 0.04);
   border-radius: 10px;
-}
-
-.project-icon {
-  width: 40px;
-  height: 40px;
-  border-radius: 10px;
-  background: rgba(255, 255, 255, 0.08);
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  font-size: 20px;
-  flex-shrink: 0;
 }
 
 .project h3 {
@@ -511,10 +477,6 @@ p:last-child {
 .contact:hover {
   border-color: var(--accent);
   transform: translateX(2px);
-}
-
-.contact>span:first-child {
-  font-size: 18px;
 }
 
 .contact small {

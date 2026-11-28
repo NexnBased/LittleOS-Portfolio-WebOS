@@ -2,20 +2,15 @@ const apps = {
   welcome: {
     title: "Welcome",
     icon: "👋",
-    width: 500,
-    height: 460,
+    width: 450,
+    height: 210,
     render: () => `
       <div class="hero">
-        <div class="avatar">S</div>
-        <div class="hero-text">
-          <h1>Hi, I'm Sebastien</h1>
-          <p class="muted" style="margin:0">13 · learning Unity &amp; JavaScript</p>
-        </div>
+        <h1>Hi, I'm Nexn</h1>
+        <p class="muted" style="margin:0">17 · learning GoLang</p>
       </div>
-      <p>I got into coding in 2020 when COVID hit and everyone was stuck at home. Opened Unity one day and never really closed it since.</p>
-      <p>Right now I'm learning <b>Unity (C#)</b> and <b>modern JavaScript</b>. This whole site is one of my JS projects.</p>
-      <p class="muted">Don't have a good profile pic yet so for now it's just my initial. Sorry.</p>
-      <p>Also: 1000+ hours in TF2, and I finally beat Half-Life 2.</p>
+      <p>Started coding in 2021. Mostly I make JavaScript projects.</p>
+      <p>Right now I'm learning <b>GoLang</b> and a lil bit of <b>Java</b>.</p>
     `,
   },
 
@@ -23,35 +18,28 @@ const apps = {
     title: "Projects",
     icon: "📁",
     width: 560,
-    height: 500,
+    height: 420,
     render: () => `
       <h1>Projects</h1>
-      <p class="muted">Stuff I've made or am still working on</p>
       <div class="project-list">
-        <div class="project">
-          <div class="project-icon">🎮</div>
-          <div>
-            <h3>Unity Platformer</h3>
-            <p>2D platformer I've been building on and off. Mostly about learning how Unity works.</p>
-            <div class="tags"><span>Unity</span><span>C#</span></div>
-          </div>
-        </div>
         <div class="project">
           <div class="project-icon">🖥️</div>
           <div>
-            <h3>LittleOS</h3>
-            <p>The site you're looking at right now. A fake desktop in the browser with draggable windows. Vanilla JS, no libraries.</p>
-            <div class="tags"><span>HTML</span><span>CSS</span><span>JS</span></div>
+            <h3>NexOS</h3>
+            <p>A whole desktop in the web. With a working filesystem and many apps.</p>
+            <div class="tags"><span>TailwindCSS</span><span>Typescript</span><span>React</span></div>
           </div>
         </div>
         <div class="project">
           <div class="project-icon">🌐</div>
           <div>
-            <h3>Some roguelike I never finished</h3>
-            <p>Had a whole idea for a small dungeon crawler. Got to like 30% and then moved on to something else.</p>
-            <div class="tags"><span>Unity</span></div>
+            <h3>GoFetch</h3>
+            <p>A CLI downloader made in GoLang, support torrents and any file</p>
+            <div class="tags"><span>Go</span></div>
           </div>
         </div>
+        <a href="https://gitlab.com/users/NexnBased/projects">View All GitLab Projects</a>
+        <a href="https://github.com/NexnBased?tab=repositories">View All GitHub Projects</a>
       </div>
     `,
   },
@@ -60,26 +48,53 @@ const apps = {
     title: "Skills",
     icon: "⚡",
     width: 460,
-    height: 420,
+    height: 450,
     render: () => `
       <h1>Skills</h1>
-      <p class="muted">What I actually know vs what I'm still figuring out</p>
       <div class="skills">
         <div class="skill">
-          <div class="skill-top"><span>HTML &amp; CSS</span><span>comfortable</span></div>
-          <div class="skill-bar"><div style="width: 82%"></div></div>
+          <div class="skill-top">
+            <span>HTML &amp; CSS</span>
+            <span>Completed</span>
+          </div>
+          <div class="skill-bar">
+            <div style="width: 100%"></div>
+          </div>
         </div>
         <div class="skill">
-          <div class="skill-top"><span>JavaScript</span><span>getting there</span></div>
-          <div class="skill-bar"><div style="width: 55%"></div></div>
+          <div class="skill-top">
+            <span>JavaScript</span>
+            <span>Almost completed</span>
+          </div>
+            <div class="skill-bar">
+            <div style="width: 90%"></div>
+          </div>
         </div>
         <div class="skill">
-          <div class="skill-top"><span>Unity / C#</span><span>learning</span></div>
-          <div class="skill-bar"><div style="width: 45%"></div></div>
+          <div class="skill-top">
+            <span>Python</span>
+            <span>learning</span>
+          </div>
+            <div class="skill-bar">
+              <div style="width: 45%"></div>
+            </div>
+          </div>
         </div>
         <div class="skill">
-          <div class="skill-top"><span>Git</span><span>basics</span></div>
-          <div class="skill-bar"><div style="width: 30%"></div></div>
+          <div class="skill-top"><span>Git</span><span>learning</span></div>
+          <div class="skill-bar"><div style="width: 60%"></div></div>
+        </div>
+        <div class="skill">
+          <div class="skill-top"><span>Rust</span><span>learning</span></div>
+          <div class="skill-bar"><div style="width: 10%"></div></div>
+        </div>
+        <div class="skill">
+          <div class="skill-top"><span>GoLang</span><span>learning</span></div>
+          <div class="skill-bar"><div style="width: 35%"></div></div>
+        </div>
+        <div class="skill">
+          <div class="skill-top"><span>Lua</span><span>learning</span></div>
+          <div class="skill-bar"><div style="width: 60%"></div></div>
         </div>
       </div>
     `,
@@ -89,17 +104,14 @@ const apps = {
     title: "Contact",
     icon: "✉️",
     width: 420,
-    height: 340,
+    height: 290,
     render: () => `
       <h1>Contact</h1>
-      <p class="muted">Where to find me</p>
       <div class="contact-list">
         <a class="contact" href="mailto:nexn1000@proton.me">
-          <span>✉️</span>
           <div><small>Email</small><b>nexn1000@proton.me</b></div>
         </a>
-        <a class="contact" href="#" onclick="return false">
-          <span>🐙</span>
+        <a class="contact" target="_blank" href="https://github.com/NexnBased">
           <div><small>GitHub</small><b>@NexnBased</b></div>
         </a>
       </div>
@@ -110,23 +122,27 @@ const apps = {
     title: "Settings",
     icon: "⚙️",
     width: 440,
-    height: 300,
+    height: 200,
     render: () => `
       <h1>Settings</h1>
-      <p class="muted">Just wallpaper really</p>
       <div class="wp-grid">
-        ${["original", "sunset", "dusk", "ocean"].map(w =>
-          `<button class="wp-opt${(document.body.dataset.wp || "original") === w ? " active" : ""}" data-wp="${w}"></button>`
-        ).join("")}
+        ${["original", "sunset", "dusk", "ocean"]
+          .map(
+            (w) =>
+              `<button class="wp-opt${(document.body.dataset.wp || "original") === w ? " active" : ""}" data-wp="${w}"></button>`,
+          )
+          .join("")}
       </div>
     `,
     after: (root) => {
-      root.querySelectorAll(".wp-opt").forEach(btn => {
+      root.querySelectorAll(".wp-opt").forEach((btn) => {
         btn.addEventListener("click", () => {
           const w = btn.dataset.wp;
           document.body.dataset.wp = w;
           localStorage.setItem("wp", w);
-          root.querySelectorAll(".wp-opt").forEach(b => b.classList.toggle("active", b === btn));
+          root
+            .querySelectorAll(".wp-opt")
+            .forEach((b) => b.classList.toggle("active", b === btn));
         });
       });
     },
@@ -139,7 +155,7 @@ if (savedWp) document.body.dataset.wp = savedWp;
 let zTop = 100;
 const open = new Map();
 
-const $ = id => document.getElementById(id);
+const $ = (id) => document.getElementById(id);
 const dockEl = $("dock");
 const winLayer = $("windows");
 const appNameEl = $("appName");
@@ -154,10 +170,6 @@ Object.entries(apps).forEach(([id, app]) => {
   btn.addEventListener("click", () => {
     const entry = open.get(id);
     if (!entry) return openApp(id);
-    if (entry.minimized) {
-      entry.minimized = false;
-      entry.el.style.display = "flex";
-    }
     focusApp(id);
   });
   dockEl.appendChild(btn);
@@ -173,8 +185,14 @@ function openApp(id) {
 
   const w = Math.min(app.width, window.innerWidth - 40);
   const h = Math.min(app.height, window.innerHeight - 130);
-  const left = Math.max(20, (window.innerWidth - w) / 2 + (Math.random() - 0.5) * 80);
-  const top  = Math.max(40, (window.innerHeight - h) / 2 + (Math.random() - 0.5) * 60);
+  const left = Math.max(
+    20,
+    (window.innerWidth - w) / 2 + (Math.random() - 0.5) * 80,
+  );
+  const top = Math.max(
+    40,
+    (window.innerHeight - h) / 2 + (Math.random() - 0.5) * 60,
+  );
 
   win.style.width = w + "px";
   win.style.height = h + "px";
@@ -185,8 +203,6 @@ function openApp(id) {
     <div class="titlebar">
       <div class="traffic">
         <button class="tl close" aria-label="Close"></button>
-        <button class="tl min" aria-label="Minimize"></button>
-        <button class="tl max" aria-label="Maximize"></button>
       </div>
       <div class="window-title">${app.title}</div>
     </div>
@@ -205,8 +221,6 @@ function openApp(id) {
 
   open.set(id, {
     el: win,
-    minimized: false,
-    maximized: false,
     prevRect: null,
     title: app.title,
   });
@@ -215,19 +229,8 @@ function openApp(id) {
     e.stopPropagation();
     closeApp(id);
   });
-  win.querySelector(".tl.min").addEventListener("click", (e) => {
-    e.stopPropagation();
-    minimizeApp(id);
-  });
-  win.querySelector(".tl.max").addEventListener("click", (e) => {
-    e.stopPropagation();
-    toggleMax(id);
-  });
   win.addEventListener("pointerdown", (e) => {
     if (!e.target.closest(".traffic")) focusApp(id);
-  });
-  win.querySelector(".titlebar").addEventListener("dblclick", (e) => {
-    if (!e.target.closest(".traffic")) toggleMax(id);
   });
 
   makeDraggable(win);
@@ -243,7 +246,9 @@ function focusApp(id) {
   zTop++;
   entry.el.style.zIndex = zTop;
 
-  document.querySelectorAll(".window.focused").forEach(w => w.classList.remove("focused"));
+  document
+    .querySelectorAll(".window.focused")
+    .forEach((w) => w.classList.remove("focused"));
   entry.el.classList.add("focused");
   appNameEl.textContent = entry.title;
 }
@@ -257,76 +262,44 @@ function closeApp(id) {
   focusTop();
 }
 
-function minimizeApp(id) {
-  const entry = open.get(id);
-  if (!entry) return;
-  entry.minimized = true;
-  entry.el.style.display = "none";
-  updateDock();
-  focusTop();
-}
-
-function toggleMax(id) {
-  const entry = open.get(id);
-  if (!entry) return;
-  const win = entry.el;
-
-  if (entry.maximized) {
-    const r = entry.prevRect;
-    win.style.left = r.left;
-    win.style.top = r.top;
-    win.style.width = r.width;
-    win.style.height = r.height;
-    win.style.borderRadius = "12px";
-    entry.maximized = false;
-  } else {
-    entry.prevRect = {
-      left: win.style.left,
-      top: win.style.top,
-      width: win.style.width,
-      height: win.style.height,
-    };
-    win.style.left = "0px";
-    win.style.top = "28px";
-    win.style.width = "100%";
-    win.style.height = (window.innerHeight - 28 - 90) + "px";
-    win.style.borderRadius = "0";
-    entry.maximized = true;
-  }
-}
-
 function focusTop() {
   let top = null;
   let bestZ = -1;
   open.forEach((entry, id) => {
-    if (entry.minimized) return;
     const z = parseInt(entry.el.style.zIndex) || 0;
-    if (z > bestZ) { bestZ = z; top = id; }
+    if (z > bestZ) {
+      bestZ = z;
+      top = id;
+    }
   });
   if (top) focusApp(top);
   else {
     appNameEl.textContent = "";
-    document.querySelectorAll(".window.focused").forEach(w => w.classList.remove("focused"));
+    document
+      .querySelectorAll(".window.focused")
+      .forEach((w) => w.classList.remove("focused"));
   }
 }
 
 function updateDock() {
-  document.querySelectorAll(".dock-app").forEach(btn => {
+  document.querySelectorAll(".dock-app").forEach((btn) => {
     const id = btn.dataset.app;
     const entry = open.get(id);
-    btn.classList.toggle("running", !!entry && !entry.minimized);
+    btn.classList.toggle("running", !!entry);
   });
 }
 
 function makeDraggable(win) {
   const bar = win.querySelector(".titlebar");
   let dragging = false;
-  let px = 0, py = 0, sx = 0, sy = 0;
+  let px = 0,
+    py = 0,
+    sx = 0,
+    sy = 0;
 
   bar.addEventListener("pointerdown", (e) => {
     if (e.button !== 0) return;
     if (e.target.closest(".traffic")) return;
-    if (win.classList.contains("maximized")) return;
 
     dragging = true;
     px = e.clientX;
@@ -341,31 +314,41 @@ function makeDraggable(win) {
     if (!dragging) return;
     const nx = sx + (e.clientX - px);
     const ny = sy + (e.clientY - py);
-    win.style.left = Math.max(-win.offsetWidth + 80, Math.min(window.innerWidth - 80, nx)) + "px";
+    win.style.left =
+      Math.max(-win.offsetWidth + 80, Math.min(window.innerWidth - 80, nx)) +
+      "px";
     win.style.top = Math.max(28, Math.min(window.innerHeight - 60, ny)) + "px";
   });
 
   const stop = (e) => {
     if (!dragging) return;
     dragging = false;
-    try { bar.releasePointerCapture(e.pointerId); } catch (_) {}
+    try {
+      bar.releasePointerCapture(e.pointerId);
+    } catch (_) {}
   };
   bar.addEventListener("pointerup", stop);
   bar.addEventListener("pointercancel", stop);
 }
 
 function makeResizable(win, id) {
-  const MIN_W = 260, MIN_H = 150;
+  const MIN_W = 260,
+    MIN_H = 150;
 
-  win.querySelectorAll(".rz").forEach(handle => {
+  win.querySelectorAll(".rz").forEach((handle) => {
     const dir = handle.className.split(" ")[1];
     let active = false;
-    let px = 0, py = 0, sw = 0, sh = 0, sl = 0, st = 0;
+    let px = 0,
+      py = 0,
+      sw = 0,
+      sh = 0,
+      sl = 0,
+      st = 0;
 
     handle.addEventListener("pointerdown", (e) => {
       if (e.button !== 0) return;
       const entry = open.get(id);
-      if (entry && entry.maximized) return;
+      if (entry) return;
 
       active = true;
       px = e.clientX;
@@ -384,25 +367,27 @@ function makeResizable(win, id) {
       const dx = e.clientX - px;
       const dy = e.clientY - py;
 
-      if (dir.includes("e")) win.style.width  = Math.max(MIN_W, sw + dx) + "px";
+      if (dir.includes("e")) win.style.width = Math.max(MIN_W, sw + dx) + "px";
       if (dir.includes("s")) win.style.height = Math.max(MIN_H, sh + dy) + "px";
 
       if (dir.includes("w")) {
         const nw = Math.max(MIN_W, sw - dx);
         win.style.width = nw + "px";
-        win.style.left = (sl + sw - nw) + "px";
+        win.style.left = sl + sw - nw + "px";
       }
       if (dir.includes("n")) {
         const nh = Math.max(MIN_H, sh - dy);
         win.style.height = nh + "px";
-        win.style.top = (st + sh - nh) + "px";
+        win.style.top = st + sh - nh + "px";
       }
     });
 
     const stop = (e) => {
       if (!active) return;
       active = false;
-      try { handle.releasePointerCapture(e.pointerId); } catch (_) {}
+      try {
+        handle.releasePointerCapture(e.pointerId);
+      } catch (_) {}
     };
     handle.addEventListener("pointerup", stop);
     handle.addEventListener("pointercancel", stop);
